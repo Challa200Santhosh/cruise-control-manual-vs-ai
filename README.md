@@ -16,7 +16,7 @@
 | 5% hill: slows down by, back after | 1.57 km/h, 8.9 s | 1.57 km/h, 8.9 s |
 | 1,000 varied cars that pass 80 to 90 | 285 | **544** |
 | Engine slower than expected (0.8 s) | fails | fails |
-| You can read the control law block by block | **yes** | no, it is code |
+| How the PI controller is built | **ordinary blocks**: gains, sums, an integrator | one block with 32 lines of code inside |
 
 Times are the author's estimates. The AI time does not include writing the specification. The 1,000 cars are calculated, the rest is measured in Simulink.
 

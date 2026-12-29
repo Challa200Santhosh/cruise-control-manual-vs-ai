@@ -21,7 +21,7 @@
 | 1,000 varied cars that pass 80 to 90 | 285 | 544 | AI |
 | Features | Short press | Short and long press, real brake, stability margins | AI |
 | Rebuild from zero | Not possible | One command | AI |
-| Readable without explanation | Block by block | Control law is code, chart arrows overlap | By hand |
+| Easy to read | Ordinary blocks everywhere | Blocks too, but the PI controller and the button logic are code inside a block, and chart labels overlap | By hand |
 | Tests tested with faults | 9 faults, 8 noticed | None | By hand |
 | What the builder can explain | Every wire | Only what was read and checked | By hand |
 
