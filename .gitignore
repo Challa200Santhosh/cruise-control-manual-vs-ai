@@ -1,0 +1,8 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.r20*
+*.slx.original
+*.zip
+__pycache__/

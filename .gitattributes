@@ -1,0 +1,9 @@
+*.slx  binary
+*.sldd binary
+*.mlx  binary
+*.mat  binary
+*.fig  binary
+*.png  binary
+*.m    text diff
+*.md   text
+*.gif binary
