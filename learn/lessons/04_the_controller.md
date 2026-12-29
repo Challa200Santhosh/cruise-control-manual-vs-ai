@@ -8,7 +8,7 @@
 
 | Step | Equation | What it adds | Without it |
 |---|---|---|---|
-| Error | `error = target - speed` | The question | - |
+| Error | `error = target - speed` | The question | Nothing to correct |
 | P | `P = Kp * error` | Reacts now | Slow |
 | I | `I_next = I_now + Ts * Ki * error` | Remembers | On a hill the car stays 1.77 km/h too slow, forever |
 | Limit | between −2 and +2 m/s² | Comfort | Asks for almost 3 m/s² |
@@ -35,6 +35,30 @@ This is what the ready-made Discrete-Time Integrator does inside, and it is exac
 You push a stuck door harder and harder. It opens suddenly and you fall in. The memory collected effort that could not be used. Anti-windup says: "your wish was not granted, stop collecting."
 
 ![Controller](../images/controller.png)
+
+## The AI's controller
+
+![AI speed control](../images/ai_speed_control.png)
+
+You already know most of it. The gains are the same. Three parts are new (orange):
+
+| Part | Equation, every 10 ms | In words |
+|---|---|---|
+| `ramp` | `vref = vref + limit(target - vref, 0.01)` | The target walks at 1 m/s² instead of jumping |
+| `target_acceleration` | `a_ff = change of vref / 0.01` | "The target is moving, so push now" |
+| `engine_model` | `vrm = vrm + 0.01/0.3 * (vref - vrm)` | Where the car should be, engine delay included |
+
+**What changes:** by hand, the error jumps to 10 km/h and the request hits the 2 m/s² limit. By AI, the error stays near 0 and the request stays near 1 m/s².
+
+![80 to 90](../../compare/figures/resume_80_to_90.png)
+
+| 80 to 90 | By hand | By AI |
+|---|---|---|
+| Overshoot | 0.34 km/h | 0.06 km/h |
+| Settled after | 2.26 s | 2.78 s |
+| Weak point | Needs its anti-windup | Trusts that the engine needs 0.3 s |
+
+**Try it:** which one is better for a delivery van with a slow engine? Move the engine delay on the [website](https://challa200santhosh.github.io/cruise-control-manual-vs-ai/).
 
 **Check yourself:** in which test does the anti-windup do nothing at all?
 

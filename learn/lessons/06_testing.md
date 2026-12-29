@@ -2,7 +2,7 @@
 
 **You will learn:** the difference between a plot, a test and a proof.
 
-| | What it is | Who judges |
+| Name | What it is | Who judges |
 |---|---|---|
 | A plot | A picture | You, with your eyes |
 | A test | A number, compared with a limit that was fixed before | The script |
@@ -31,8 +31,8 @@ If a fault changes **nothing at all** in the numbers, it probably never reached 
 
 ## What nine green tests do not say
 - That the equations match a real car. Nobody has measured one here.
-- That it works for another car. See [1,000 random cars](../../compare/manual_vs_ai.md#1000-cars-that-are-not-perfect).
-- That parts which were never used are right. See the [anti-windup of the AI model](../../compare/manual_vs_ai.md#what-the-ai-tests-never-checked).
+- That it works for another car. See [1,000 random cars](../../compare/README.md#1000-cars-that-are-not-perfect).
+- That parts which were never used are right. See the [anti-windup of the AI model](../../compare/README.md#what-the-ai-tests-never-checked).
 
 The way to real confidence, in order: test the model (MIL), test the generated code (SIL, PIL), test it on real-time hardware (HIL), test it in the car, and compare every step with the one before. This repo stops at MIL.
 

@@ -1,3 +1,12 @@
+> **In this repo:** this folder is the AI-built side of [the comparison](../compare/README.md). It is a copy of [cruise-control-mbd-simulink](https://github.com/Challa200Santhosh/cruise-control-mbd-simulink), built by Claude Code connected to MATLAB in about 10 to 20 minutes (author's estimate), from [docs/SPEC.md](docs/SPEC.md).
+>
+> | Read this first | Why |
+> |---|---|
+> | [The controller drawn as blocks](../learn/images/ai_speed_control.png) | In the model it is [32 lines of code](build/fcn_Speed_Ctrl.m) |
+> | [The mode logic, cleaned up](../learn/images/logic_ai.png) | In the [real chart](../learn/images/chart_ai.png) the labels overlap |
+> | [Every AI block explained](../learn/block_by_block.md#built-by-ai-whole-system) | What it reads, gives, and why |
+> | [How to build it with AI yourself](../learn/lessons/07_building_it_with_ai.md) | Setup, prompts, checks |
+
 # Cruise Control — Model-Based Design in MATLAB/Simulink
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Challa200Santhosh/cruise-control-mbd-simulink&file=run_demo.m)

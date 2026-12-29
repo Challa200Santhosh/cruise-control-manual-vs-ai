@@ -30,7 +30,7 @@ After a step in the request:
 
 <details><summary>Answer</summary>
 
-No. Both the hand-built and the AI-built controller then overshoot by more than 1.4 km/h in the 80 to 90 drive, and the limit is 0.5. See [the comparison](../../compare/manual_vs_ai.md).
+No. Both the hand-built and the AI-built controller then overshoot by more than 1.4 km/h in the 80 to 90 drive, and the limit is 0.5. See [the comparison](../../compare/README.md).
 </details>
 
 Next: [4. The controller](04_the_controller.md)

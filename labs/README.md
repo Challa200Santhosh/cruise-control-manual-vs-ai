@@ -28,7 +28,7 @@ All results marked *measured* come from [fault_results.md](fault_results.md), ma
 
 ## 1. Follow one press of SET
 Open `start_here`. Write down, for each block between `set_button` and `vehicle`, what goes in and what comes out at t = 2.0 s.
-**Check:** [block_by_block.md](../learn/block_by_block.md), or the tour on the website.
+**Check:** [Every block and wire](../learn/block_by_block.md), or the tour on the website.
 
 ## 2. Take away the brake
 In `mode_logic`, on the arrow from Engaged to StandBy, delete `brake ||`. Run `test_REQ04`.

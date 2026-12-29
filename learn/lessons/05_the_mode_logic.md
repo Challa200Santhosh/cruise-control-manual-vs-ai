@@ -33,6 +33,24 @@ Square brackets: *when*. Curly brackets: *do this on the way*.
 ## Every variable needs a first value
 `{v_set = 0;}` on the starting arrow. Without it, RESUME reads a value that was never written. Simulink stops with an error. In C code you might get a random number instead.
 
+## The AI's logic
+
+| By hand | By AI |
+|---|---|
+| ![By hand](../images/logic_manual.png) | ![By AI](../images/logic_ai.png) |
+
+Same states, same order. What differs:
+
+| Situation | By hand | By AI |
+|---|---|---|
+| Limits | `v_kph>=30` in the chart | `v_kph >= CC_VMIN`, set in one file |
+| SET while engaged | Ignored | Stores the new speed |
+| + and − during override | Ignored | Work |
+| A press counts | When the button goes down | When it is released, or every 0.8 s if held |
+| Memory for RESUME | `v_set` | `v_set_last` |
+
+This is a cleaned-up drawing. Open the [real AI chart](../images/chart_ai.png): it works, but the labels lie on top of each other. Nobody can review it like that. **"Make it readable" belongs in your specification too.**
+
 **Check yourself:** why does `v_set` not go back to 0 when the driver brakes?
 
 <details><summary>Answer</summary>
