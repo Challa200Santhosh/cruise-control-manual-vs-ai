@@ -86,4 +86,4 @@ run_fault_tests     % puts in nine faults, shows which ones are noticed
 - The hand-built model has no long press for + and −, and its lower limit of 30 km/h is not tested.
 - The hand-built model was placed block by block by the author. An AI tutor explained the theory and checked it. The tests, labelled copy, lessons and website were written with AI help.
 
-Challa Santhosh
+*Challa Santhosh
